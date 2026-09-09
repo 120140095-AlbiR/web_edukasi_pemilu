@@ -6,7 +6,7 @@ import pilkadaImage from './assets/pilkada.jpg'
 import logoKpuImage from './assets/logo_kpu.jpg'
 import tataCaraImage from './assets/tata_cara.png'
 import syaratImage from './assets/syarat.png'
-import ujiPemahamanImage from './assets/uji_pemahaman.jpg'
+import etikaImage from './assets/etika.png'
 
 document.querySelector('#app').innerHTML = `
 ${renderHeader()}
@@ -71,11 +71,11 @@ ${renderHeader()}
     <section class="content-section topic-card">
       <p class="section-number">06</p>
       <div>
-        <h2>Uji Pemahaman</h2>
-        <p class="placeholder">Jawab kuis edukasi untuk menguji seberapa jauh pemahaman Anda tentang KPU, pemilu, dan pilkada.</p>
-        <a href="/kuis.html" class="topic-link">Mulai Kuis →</a>
+        <h2>Etika Memilih</h2>
+        <p class="placeholder">Pelajari etika dalam memilih, cara menghadapi disinformasi, dan bentuk kecurangan pemilu.</p>
+        <a href="/etika.html" class="topic-link">Pelajari etika →</a>
       </div>
-      <img src="${ujiPemahamanImage}" alt="Ilustrasi uji pemahaman" class="topic-image">
+      <img src="${etikaImage}" alt="Ilustrasi etika pemilu dan pilkada" class="topic-image">
     </section>
   </div>
 </main>

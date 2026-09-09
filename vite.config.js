@@ -11,7 +11,7 @@ export default defineConfig({
         pilkada: resolve(__dirname, 'pilkada.html'),
         pelaksanaan: resolve(__dirname, 'pelaksanaan.html'),
         syarat: resolve(__dirname, 'syarat.html'),
-        kuis: resolve(__dirname, 'kuis.html'),
+        etika: resolve(__dirname, 'etika.html'),
       }
     }
   }

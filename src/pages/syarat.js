@@ -1,12 +1,13 @@
 import { renderHeader, renderFooter } from '../components/layout.js'
+import syaratImage from '../assets/syarat.png'
 
 document.querySelector('#app').innerHTML = `
 ${renderHeader()}
 <main>
   <section class="page-header section section-red">
-    <div class="section-inner">
-      <h1>Syarat Mengikuti</h1>
-      <p>Persyaratan menjadi pemilih dan calon dalam pemilu dan pilkada</p>
+    <div class="section-inner page-header-inner">
+      <div><h1>Syarat Mengikuti</h1><p>Persyaratan menjadi pemilih dan calon dalam pemilu dan pilkada</p></div>
+      <img src="${syaratImage}" alt="Ilustrasi syarat mengikuti pemilu" class="page-header-image">
     </div>
   </section>
   <div class="reading-area">

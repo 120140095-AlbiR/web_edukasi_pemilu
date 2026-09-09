@@ -78,6 +78,9 @@ h2 { font-size: clamp(2rem, 5vw, 4rem); font-weight: 400; }
 /* Multi-page styling */
 .page-header { min-height: 320px; display: flex; align-items: center; background: var(--red); color: #fff; }
 .page-header .section-inner { padding-block: 64px; }
+.page-header-inner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(240px, 360px); align-items: center; gap: 48px; }
+.page-header-image { width: 100%; height: 190px; object-fit: contain; border: 4px solid #fff; background: #fff; }
+.page-header-logo { padding: 24px; }
 .page-header h1 { color: #fff; font-size: clamp(2rem, 6vw, 4rem); margin-bottom: 16px; }
 .page-header p { font-size: 1.1rem; opacity: 0.95; margin: 0; }
 
@@ -102,6 +105,8 @@ main { min-height: calc(100vh - 152px); }
 @media (max-width: 760px) {
   .page-header { min-height: 240px; }
   .page-header .section-inner { padding-block: 32px; }
+  .page-header-inner { grid-template-columns: 1fr; gap: 24px; }
+  .page-header-image { max-width: 360px; height: 150px; }
   .article-content { padding: 32px 0; width: min(100% - 20px, 820px); margin: 0 auto; }
   .article-content h2 { margin-top: 28px; }
   .article-content h3 { margin-top: 20px; }

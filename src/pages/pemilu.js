@@ -1,12 +1,13 @@
 import { renderHeader, renderFooter } from '../components/layout.js'
+import pemiluImage from '../assets/pemilu.jpeg'
 
 document.querySelector('#app').innerHTML = `
 ${renderHeader()}
 <main>
   <section class="page-header section section-red">
-    <div class="section-inner">
-      <h1>Pemilu</h1>
-      <p>Memahami pemilihan umum dan pentingnya partisipasi masyarakat</p>
+    <div class="section-inner page-header-inner">
+      <div><h1>Pemilu</h1><p>Memahami pemilihan umum dan pentingnya partisipasi masyarakat</p></div>
+      <img src="${pemiluImage}" alt="Ilustrasi pemilu" class="page-header-image">
     </div>
   </section>
   <div class="reading-area">

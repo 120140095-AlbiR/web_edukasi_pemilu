@@ -1,12 +1,13 @@
 import { renderHeader, renderFooter } from '../components/layout.js'
+import logoKpuImage from '../assets/logo_kpu.jpg'
 
 document.querySelector('#app').innerHTML = `
 ${renderHeader()}
 <main>
   <section class="page-header section section-red">
-    <div class="section-inner">
-      <h1>Sejarah KPU</h1>
-      <p>Mengenal perjalanan Komisi Pemilihan Umum Indonesia</p>
+    <div class="section-inner page-header-inner">
+      <div><h1>Sejarah KPU</h1><p>Mengenal perjalanan Komisi Pemilihan Umum Indonesia</p></div>
+      <img src="${logoKpuImage}" alt="Logo KPU" class="page-header-image page-header-logo">
     </div>
   </section>
   <div class="reading-area">

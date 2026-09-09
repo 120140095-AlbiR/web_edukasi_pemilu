@@ -14,7 +14,7 @@ export function renderHeader() {
         <a href="/sejarah.html">Sejarah KPU</a>
         <a href="/pelaksanaan.html">Pelaksanaan</a>
         <a href="/syarat.html">Syarat</a>
-        <a href="/kuis.html">Kuis</a>
+        <a href="/etika.html">Etika</a>
       </nav>
     </header>
   `

@@ -1,12 +1,13 @@
 import { renderHeader, renderFooter } from '../components/layout.js'
+import pilkadaImage from '../assets/pilkada.jpg'
 
 document.querySelector('#app').innerHTML = `
 ${renderHeader()}
 <main>
   <section class="page-header section section-red">
-    <div class="section-inner">
-      <h1>Pilkada</h1>
-      <p>Mengenal pemilihan kepala daerah dan pentingnya kepemimpinan lokal</p>
+    <div class="section-inner page-header-inner">
+      <div><h1>Pilkada</h1><p>Mengenal pemilihan kepala daerah dan pentingnya kepemimpinan lokal</p></div>
+      <img src="${pilkadaImage}" alt="Ilustrasi pilkada" class="page-header-image">
     </div>
   </section>
   <div class="reading-area">

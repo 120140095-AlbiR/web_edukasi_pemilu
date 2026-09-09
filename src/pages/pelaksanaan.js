@@ -1,12 +1,13 @@
 import { renderHeader, renderFooter } from '../components/layout.js'
+import tataCaraImage from '../assets/tata_cara.png'
 
 document.querySelector('#app').innerHTML = `
 ${renderHeader()}
 <main>
   <section class="page-header section section-red">
-    <div class="section-inner">
-      <h1>Tata Cara Pelaksanaan</h1>
-      <p>Langkah-langkah dalam menyelenggarakan pemilu dan pilkada</p>
+    <div class="section-inner page-header-inner">
+      <div><h1>Tata Cara Pelaksanaan</h1><p>Langkah-langkah dalam menyelenggarakan pemilu dan pilkada</p></div>
+      <img src="${tataCaraImage}" alt="Ilustrasi tata cara pelaksanaan" class="page-header-image">
     </div>
   </section>
   <div class="reading-area">
