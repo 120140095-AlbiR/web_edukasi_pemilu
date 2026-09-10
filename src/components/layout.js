@@ -11,7 +11,7 @@ export function renderHeader() {
         <a href="/">Beranda</a>
         <a href="/pemilu.html">Pemilu</a>
         <a href="/pilkada.html">Pilkada</a>
-        <a href="/sejarah.html">Sejarah KPU</a>
+        <a href="/sejarah.html">Tentang KPU</a>
         <a href="/pelaksanaan.html">Pelaksanaan</a>
         <a href="/syarat.html">Syarat</a>
         <a href="/etika.html">Etika</a>

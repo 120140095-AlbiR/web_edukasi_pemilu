@@ -20,6 +20,14 @@ ${renderHeader()}
         <li>Sehat jasmani dan rohani (tidak sedang dipidana penjara)</li>
         <li>Hak pilih tidak dicabut berdasarkan keputusan pengadilan</li>
       </ul>
+
+      <h2>Klasifikasi Status Pemilih</h2>
+      <p>Status pemilih menunjukkan daftar tempat seorang pemilih tercatat dan menentukan layanan yang dapat digunakan saat pemungutan suara.</p>
+      <ul>
+        <li><strong>DPT:</strong> Pemilih yang sudah terdaftar dalam Daftar Pemilih Tetap dan dapat memilih sesuai TPS yang ditentukan.</li>
+        <li><strong>DPTb:</strong> Pemilih yang terdaftar dalam DPT, tetapi mengajukan pindah memilih karena alasan tertentu dan memilih di TPS tujuan.</li>
+        <li><strong>DPK:</strong> Pemilih yang memenuhi syarat, tetapi belum tercatat dalam DPT atau DPTb. Pemilih ini dapat menggunakan hak pilih sesuai ketentuan dan ketersediaan surat suara.</li>
+      </ul>
       
       <h2>Syarat Menjadi Calon Anggota DPR/DPRD</h2>
       <ul>

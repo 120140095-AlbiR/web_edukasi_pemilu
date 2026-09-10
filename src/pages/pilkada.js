@@ -26,6 +26,14 @@ ${renderHeader()}
       <h2>Tingkatan Pilkada</h2>
       <p><strong>Pilkada Gubernur:</strong> Pemilihan gubernur di tingkat provinsi.</p>
       <p><strong>Pilkada Bupati/Walikota:</strong> Pemilihan bupati atau walikota di tingkat kabupaten atau kota.</p>
+
+      <h2>Jenis Surat Suara Pilkada</h2>
+      <p>Jenis surat suara Pilkada mengikuti jabatan kepala daerah yang dipilih di wilayah masing-masing.</p>
+      <ul>
+        <li>Surat suara pemilihan Gubernur dan Wakil Gubernur</li>
+        <li>Surat suara pemilihan Bupati dan Wakil Bupati</li>
+        <li>Surat suara pemilihan Walikota dan Wakil Walikota</li>
+      </ul>
       
       <h2>Sejarah Pilkada Indonesia dan Lampung</h2>
       <p>Pilkada secara langsung dimulai tahun 2005 setelah amandemen UUD 1945. Sebelumnya, kepala daerah dipilih oleh DPRD. Perubahan ini memastikan bahwa rakyat memiliki suara langsung dalam memilih pemimpin daerah mereka.</p>

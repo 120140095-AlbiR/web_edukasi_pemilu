@@ -40,6 +40,16 @@ ${renderHeader()}
         <li>Manipulasi proses pemungutan dan penghitungan suara.</li>
       </ul>
 
+      <h2>Mitos dan Fakta Pemilu</h2>
+      <p><strong>Mitos:</strong> Satu suara tidak akan memengaruhi hasil pemilu.</p>
+      <p><strong>Fakta:</strong> Setiap suara merupakan bagian dari hasil akhir dan membantu menentukan pilihan masyarakat.</p>
+      <p><strong>Mitos:</strong> Informasi yang sering dibagikan pasti benar.</p>
+      <p><strong>Fakta:</strong> Informasi tetap perlu diperiksa melalui sumber resmi dan media tepercaya sebelum dipercaya atau dibagikan.</p>
+      <p><strong>Mitos:</strong> Politik uang adalah hal yang wajar dalam pemilu.</p>
+      <p><strong>Fakta:</strong> Politik uang dapat menjadi pelanggaran dan merusak kebebasan pemilih dalam menentukan pilihan.</p>
+      <p><strong>Mitos:</strong> Berbeda pilihan berarti tidak boleh berteman.</p>
+      <p><strong>Fakta:</strong> Perbedaan pilihan adalah hal wajar dalam demokrasi dan harus disikapi dengan saling menghormati.</p>
+
       <h2>Peran Kita</h2>
       <p>Pemilih dapat membantu menjaga pemilu dengan bersikap jujur, kritis, menghormati pilihan orang lain, dan melaporkan dugaan pelanggaran kepada lembaga yang berwenang.</p>
     </article>

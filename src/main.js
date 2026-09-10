@@ -44,7 +44,7 @@ ${renderHeader()}
     <section class="content-section topic-card">
       <p class="section-number">03</p>
       <div>
-        <h2>KPU</h2>
+        <h2>Tentang KPU</h2>
         <p class="placeholder">Mengenal perjalanan dan peran Komisi Pemilihan Umum Indonesia dalam demokrasi.</p>
         <a href="/sejarah.html" class="topic-link">Pelajari lebih lanjut →</a>
       </div>
